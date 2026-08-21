@@ -188,6 +188,45 @@ main {
     linear-gradient(0deg, rgba(5, 4, 7, 0.72) 0%, transparent 45%, rgba(5, 4, 7, 0.34) 100%);
 }
 
+.sponsor-banner {
+  position: absolute;
+  top: clamp(1rem, 3vw, 2.5rem);
+  right: clamp(1rem, 4vw, 4rem);
+  z-index: 1;
+  width: min(520px, calc(100% - 2rem));
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.85rem;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(99, 209, 216, 0.55);
+  color: var(--ink);
+  background: rgba(5, 4, 7, 0.8);
+  box-shadow: 0 0 30px rgba(99, 209, 216, 0.13);
+  font-size: clamp(0.72rem, 1.1vw, 0.88rem);
+  line-height: 1.35;
+  backdrop-filter: blur(12px);
+}
+
+.sponsor-banner:hover {
+  border-color: var(--ember);
+  background: rgba(22, 8, 8, 0.9);
+}
+
+.sponsor-banner-label,
+.sponsor-banner-action {
+  color: var(--teal);
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.sponsor-banner-action {
+  color: var(--ember);
+  white-space: nowrap;
+}
+
 .hero-copy {
   max-width: min(760px, 86vw);
   transform: translate3d(calc(var(--mx, 0) * -10px), calc(var(--my, 0) * -8px), 0);
@@ -812,6 +851,17 @@ h2 {
     bottom: auto;
     width: auto;
     margin-top: 1.8rem;
+  }
+
+  .sponsor-banner {
+    top: 1rem;
+    right: 1rem;
+    grid-template-columns: 1fr auto;
+    width: min(420px, calc(100% - 2rem));
+  }
+
+  .sponsor-banner-label {
+    grid-column: 1 / -1;
   }
 
   .world,
