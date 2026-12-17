@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Rabbititi character card archive, contact information, and Steam page link.">
     <title>Rabbititi | Character Cards</title>
+    <link rel="preload" href="assets/web_bg.webp" as="image">
     <link rel="preload" href="assets/rabbititi-logo-card.png" as="image">
+    <link rel="icon" type="image/png" href="assets/webIcon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -14,7 +16,7 @@
 
     <aside class="side-nav" aria-label="Rabbititi navigation">
       <a class="brand-mark" href="index.html#home" aria-label="Rabbititi home">
-        <img src="assets/rabbititi-logo-card.png" alt="Rabbititi">
+        <img src="assets/webIcon.png" alt="Rabbititi">
       </a>
       <nav>
         <a href="index.html#home" class="nav-link">Home</a>
@@ -28,6 +30,8 @@
 
     <main>
       <section class="characters-hero section compact-section" data-section id="cards">
+        <img class="hero-bg" src="assets/web_bg.webp" alt="" width="3840" height="2160" fetchpriority="high">
+        <div class="hero-vignette" aria-hidden="true"></div>
         <div class="section-copy">
           <p class="kicker">Character Archive</p>
           <h1 class="page-title glitch" data-text="CARDS">CARDS</h1>
@@ -55,57 +59,92 @@
         <div class="character-grid" aria-label="Rabbititi character cards">
           <article class="character-card featured-card">
             <div class="card-art rabbit-art">
-              <img src="assets/rabbititi-flyer.png" alt="Rabbititi rabbit character and flyer art.">
+              <div class="card-duo">
+                <img class="card-player" src="assets/player.png" alt="Rabbititi full-body player character art." width="960" height="2160">
+                <img class="card-sister" src="assets/sister.png" alt="" width="288" height="279">
+              </div>
             </div>
             <div class="card-copy">
               <p class="card-type">Starter Role</p>
               <h3>Rabbititi</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus porta metus sed lectus dictum.</p>
+              <p>Rabbititi: Protagonist of Rabbititi: Stolen Seconds, living in adventures with his sister.</p>
             </div>
           </article>
 
           <article class="character-card">
-            <div class="card-art symbol-art">I</div>
+            <div class="card-art boss-art">
+              <img src="assets/boss-01.png" alt="Unrevealed boss silhouette I." width="841" height="1115">
+            </div>
             <div class="card-copy">
-              <p class="card-type">Wanderer</p>
-              <h3>Moonlit Courier</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec feugiat massa vitae enim.</p>
+              <p class="card-type">Unrevealed Boss · I</p>
+              <h3>Sealed Encounter I</h3>
+              <p>Shadowed court figure in wide-brimmed silhouette. Full character art remains sealed until release.</p>
             </div>
           </article>
 
           <article class="character-card">
-            <div class="card-art symbol-art">II</div>
+            <div class="card-art boss-art">
+              <img src="assets/boss-02.png" alt="Unrevealed boss silhouette II." width="634" height="1217">
+            </div>
             <div class="card-copy">
-              <p class="card-type">Guardian</p>
-              <h3>Gatekeeper Thorn</h3>
-              <p>Praesent nec tortor vel lorem imperdiet tempor. Curabitur vel nisl sit amet arcu.</p>
+              <p class="card-type">Unrevealed Boss · II</p>
+              <h3>Sealed Encounter II</h3>
+              <p>Cloaked sovereign silhouette. Character identity and complete artwork remain locked prior to launch.</p>
             </div>
           </article>
 
           <article class="character-card">
-            <div class="card-art symbol-art">III</div>
+            <div class="card-art boss-art">
+              <img src="assets/boss-03.png" alt="Unrevealed boss silhouette III." width="780" height="1383">
+            </div>
             <div class="card-copy">
-              <p class="card-type">Trickster</p>
-              <h3>Velvet Hex</h3>
-              <p>Aliquam erat volutpat. Morbi rutrum massa non ipsum commodo, nec luctus sem luctus.</p>
+              <p class="card-type">Unrevealed Boss · III</p>
+              <h3>Sealed Encounter III</h3>
+              <p>Shadowed figure from the city depths. Full visual reveal arrives with formal release.</p>
             </div>
           </article>
 
           <article class="character-card">
-            <div class="card-art symbol-art">IV</div>
+            <div class="card-art boss-art">
+              <img src="assets/boss-04.png" alt="Unrevealed boss silhouette IV." width="469" height="1031">
+            </div>
             <div class="card-copy">
-              <p class="card-type">Oracle</p>
-              <h3>Clockwork Saint</h3>
-              <p>Sed faucibus arcu a massa malesuada, vitae vulputate justo accumsan. Nunc a magna.</p>
+              <p class="card-type">Unrevealed Boss · IV</p>
+              <h3>Sealed Encounter IV</h3>
+              <p>Silhouette preview only. Full character art and encounter details remain sealed until formal release.</p>
             </div>
           </article>
 
           <article class="character-card">
-            <div class="card-art symbol-art">V</div>
+            <div class="card-art boss-art">
+              <img src="assets/boss-05.png" alt="Unrevealed boss silhouette V." width="906" height="1550">
+            </div>
             <div class="card-copy">
-              <p class="card-type">Sponsor Slot</p>
-              <h3>Custom Role</h3>
-              <p>Phasellus facilisis ligula at turpis hendrerit, vitae posuere elit congue. Integer posuere.</p>
+              <p class="card-type">Unrevealed Boss · V</p>
+              <h3>Sealed Encounter V</h3>
+              <p>Chained silhouette from the lower aisles. Complete artwork remains veiled before launch.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="card-art boss-art">
+              <img src="assets/boss-06.png" alt="Unrevealed boss silhouette VI." width="935" height="980">
+            </div>
+            <div class="card-copy">
+              <p class="card-type">Unrevealed Boss · VI</p>
+              <h3>Sealed Encounter VI</h3>
+              <p>Crowned silhouette teaser. Full character design and story details remain sealed until release.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="card-art boss-art">
+              <img src="assets/boss-07.png" alt="Unrevealed boss silhouette VII." width="912" height="1663">
+            </div>
+            <div class="card-copy">
+              <p class="card-type">Unrevealed Boss · VII</p>
+              <h3>Sealed Encounter VII</h3>
+              <p>Masked stage silhouette. Full character artwork remains hidden until formal release.</p>
             </div>
           </article>
         </div>

@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Rabbititi is a dark fairytale game world of looping adventures, projected beta access, role design, and sponsor collaboration.">
     <title>Rabbititi | Adventures That Never End</title>
-    <link rel="preload" href="assets/rabbititi-hero.png" as="image">
-    <link rel="preload" href="assets/rabbititi-logo-card.png" as="image">
+    <link rel="preload" href="assets/web_bg.webp" as="image">
+    <link rel="icon" type="image/png" href="assets/webIcon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -15,7 +15,7 @@
 
     <aside class="side-nav" aria-label="Rabbititi navigation">
       <a class="brand-mark" href="index.html#home" aria-label="Rabbititi home">
-        <img src="assets/rabbititi-logo-card.png" alt="Rabbititi">
+        <img src="assets/webIcon.png" alt="Rabbititi">
       </a>
       <nav>
         <a href="#home" class="nav-link is-active">Home</a>
@@ -29,21 +29,8 @@
 
     <main>
       <section class="hero section" id="home" data-section>
-        <div class="hero-bg" aria-hidden="true">
-          <img class="hero-frame is-visible" src="assets/rabbititi-hero.png" alt="">
-          <img class="hero-frame" src="assets/rabbititi-flyer.png" alt="">
-        </div>
+        <img class="hero-bg" src="assets/web_bg.webp" alt="" width="3840" height="2160" fetchpriority="high">
         <div class="hero-vignette" aria-hidden="true"></div>
-        <a
-          class="sponsor-banner"
-          href="https://afdian.com/a/rabbititi"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="sponsor-banner-label">Sponsor page open</span>
-          <span>Indie game Rabbititi has opened its sponsor page on Afdian.</span>
-          <span class="sponsor-banner-action">Visit Afdian ↗</span>
-        </a>
         <div class="hero-copy">
           <p class="kicker">Projected beta access now forming</p>
           <h1 class="glitch" data-text="RABBITITI">RABBITITI</h1>
@@ -55,6 +42,22 @@
         </div>
         <div class="hero-panel">
           <p>Early follow. Beta access. Shape in-game roles. Sponsor exclusive level design.</p>
+        </div>
+        <div class="hero-duo">
+          <img class="hero-player" src="assets/player.png" alt="" width="960" height="2160">
+          <img class="hero-sister" src="assets/sister.png" alt="" width="288" height="279">
+        </div>
+      </section>
+
+      <section class="follow-strip" aria-labelledby="follow-heading">
+        <img class="follow-art" src="assets/follow_hover.webp" alt="" width="640" height="597" loading="lazy">
+        <div>
+          <h2 id="follow-heading">Follow us</h2>
+          <ul class="follow-platforms">
+            <li><a class="button ghost" href="https://www.youtube.com/@kusaameda_lei">YouTube</a></li>
+            <li><a class="button ghost" href="https://x.com/kusaameda_lei">X</a></li>
+            <li><span class="button ghost" aria-disabled="true">Discord · Coming soon</span></li>
+          </ul>
         </div>
       </section>
 
@@ -101,8 +104,7 @@
           <h2>Adventures that never end.</h2>
           <p>
             This first page is ready as a visual landing point for the domain: left navigation,
-            smooth banner transitions, glitch motion, dark fairytale atmosphere, and your reference
-            artwork held clearly in the composition.
+            glitch motion and a dark fairytale atmosphere.
           </p>
           <a class="button primary" href="mailto:kusaameda@rabbititi.com">Start A Collaboration</a>
           <a class="button ghost" href="characters.html">Character Cards</a>
